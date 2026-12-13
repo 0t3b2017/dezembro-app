@@ -1,5 +1,5 @@
 /* Dezembro — service worker: cache offline do app inteiro */
-const CACHE = 'dezembro-v2';
+const CACHE = 'dezembro-v3';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
